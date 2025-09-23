@@ -1,4 +1,4 @@
-# 🌱 Sustainability AI: Cloud Carbon Emissions & Cost Optimization with BigQuery  
+# 🌱 Sustainability AI: Cloud Carbon Footprint Reduction with BigQuery
 
 This project was developed as part of a **BigQuery Hackathon submission**, showcasing how cloud analytics and AI can be applied to one of today’s most urgent challenges: **reducing the carbon footprint of cloud computing**.  
 
@@ -6,7 +6,7 @@ We built a **synthetic dataset** to simulate real-world cloud usage and emission
 
 ---
 
-## ⚡ Why This Project?  
+## Why This Project?  
 
 Cloud computing powers innovation worldwide, but it also has a significant **carbon footprint**. As workloads scale across services and regions, organizations need better tools to:  
 
@@ -19,7 +19,7 @@ This project demonstrates how **BigQuery** can serve as both the analytics engin
 
 ---
 
-## 📂 Project Structure  
+## Project Structure  
 
 The project consists of **two notebooks**:  
 
@@ -47,7 +47,7 @@ The project consists of **two notebooks**:
 
 ---
 
-## 🗄️ Synthetic Dataset  
+## Synthetic Dataset  
 
 ⚠️ **Dataset Disclaimer**  
 - The dataset used in this project is **synthetic**.  
@@ -59,20 +59,17 @@ The project consists of **two notebooks**:
 
 We made this dataset **publicly accessible**, so others can reproduce the analysis and build upon the project.  
 
----
+To make the dataset more realistic, we introduced **controlled variations**:  
 
-## 🏗️ Architecture Overview  
+To make this synthetic dataset behave like real usage rather than flat numbers, we introduced natural fluctuations: seasonal cycles across the year, weekend dips for enterprise workloads and spikes for consumer services, month-end and quarter-end surges, and regional holiday effects such as Diwali in India, Black Friday in the US, or Lunar New Year in Asia.  
 
-1. **Synthetic dataset creation** → mimic real-world cloud usage, costs, and emissions.  
-2. **Notebook 1** → track, forecast, and interpret carbon emissions.  
-3. **Notebook 2** → compare cost vs emissions, run simulations, and design strategies.  
-4. **BigQuery AI functions** → forecasting, natural language insights, fact-checking.  
-5. **BigFrames** → scalable Python analysis for cost–carbon trade-offs.  
-6. **Kaggle + Vertex AI notebooks** → used together (Kaggle for AI functions, Vertex for BigFrames).  
+We also added steady growth over time to reflect organic cloud adoption, random noise to avoid perfectly smooth curves, and differences in how projects and regions emphasize services (for example, retail leaning on Pub/Sub and load balancers, or Europe North showing heavier GenAI usage).  
+
+Together these adjustments make the dataset **dynamic, diverse, and realistic**, while still being fully synthetic and safe to share publicly.  
 
 ---
 
-## 🎯 Outcomes  
+## Outcomes  
 
 - Showed how **BigQuery AI** can turn raw cloud usage data into **forecasts, insights, and what-if scenarios**.  
 - Demonstrated **cost + carbon optimization** using BigFrames.  
@@ -81,7 +78,7 @@ We made this dataset **publicly accessible**, so others can reproduce the analys
 
 ---
 
-## 📖 References  
+## References  
 
 - [BigQuery AI Documentation](https://cloud.google.com/bigquery/docs/generative-ai)  
 - [BigFrames Documentation](https://cloud.google.com/python/docs/bigframes)  
@@ -89,7 +86,17 @@ We made this dataset **publicly accessible**, so others can reproduce the analys
 
 ---
 
-## 💡 Next Steps  
+## Relevant Links  
+
+- [Hackathon Writeup](https://www.kaggle.com/competitions/bigquery-ai-hackathon/writeups/new-writeup-1757690812851)   
+- [Notebook 1: Sustainability AI: Forecasting Carbon Footprint](https://www.kaggle.com/code/nidhis4444/sustainability-ai-forecasting-carbon-footprint)
+- [Notebook 2: Sustainability AI: Optimizing Cost and Carbon](https://www.kaggle.com/code/nidhis4444/sustainability-ai-optimizing-cost-and-carbon)
+- [Cloud Carbon Emissions Dataset](https://www.kaggle.com/datasets/nidhis4444/cloud-carbon-emissions-dataset/data/data/data)  
+- [Youtube Video](https://www.youtube.com/shorts/3qAbODZV5qw)
+  
+---
+
+## Next Steps  
 
 Future improvements could include:  
 - Adding **real cloud billing datasets** for accuracy  
